@@ -1,0 +1,4 @@
+libsane-dev
+sane-utils
+libsane-hpaio
+gv

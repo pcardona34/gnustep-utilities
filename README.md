@@ -14,17 +14,18 @@ and then to build and install them into a GNUstep Desktop.
 
 ## List of available Utilities
 
-- Affiche
-- Calculator
-- Console
-- DictionaryReader
-- Fontmanager
-- FTP
-- MemWatch
-- MountUp
-- ScanImage
-- StepSync
-- Zipper
+- Affiche: Manage Sticky Notes
+- Calculator: A simple calculator from GNUstep examples
+- Console: System Log Reader
+- DictionaryReader:  A Dict Client
+- Fontmanager: Display and install Fonts
+- FTP: a FTP Client
+- MemWatch: Monitoring Memory Use
+- MountUp: Managing Removable Media
+- PaperScan: Obvious Scanner Tool
+- ScanImage : Other Scan Utility
+- StepSync: Folders Sync and BackupTool
+- Zipper: Archiver Tool
 
 ## Purgatory
 
